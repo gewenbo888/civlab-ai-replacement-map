@@ -112,21 +112,21 @@ export default function PlatformPage() {
           </h2>
           <p className="text-sm opacity-80 max-w-3xl mb-4 leading-relaxed">
             {lang === "zh"
-              ? "经过 29 天实测 80 款在线工具，所以第 1 步是把收银台收归自有：79 个 MCP/x402 接口与 77 套自托管源码包（$59 对比 $1,663）加《现实主权》数字版（¥99 / $29），利润 100% 归你。"
-              : "After 29 days testing 80 live x402 APIs, however, step 1 is owning checkout: 77 self-hosted kits ($59 vs $1,663) + 180k-word Reality Sovereignty OS ($29), 0% platform cut."}
+              ? "经过 29 天实测 83 款在线工具，所以第 1 步是把收银台收归自有：83 个 MCP/x402 接口与 81 套自托管源码包（$59 对比 $1,739，立省 $1,680）加《现实主权》数字版（¥99 / $29），利润 100% 归你。"
+              : "After 29 days testing 83 live x402 APIs, however, step 1 is owning checkout: 81 self-hosted kits ($59 vs $1,739 — save $1,680) + 180k-word Reality Sovereignty OS ($29), 0% platform cut."}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
-            <a href="https://psyverse.fun/pay?src=civlab-ai-replacement-map" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
+            <a href="https://psyverse.fun/pay?sku=master&src=civlab-ai-replacement-map" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
               <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "旗舰著作 · ¥99 / $29" : "FLAGSHIP TREATISE · $29 / ¥99"}</div>
               <div className="text-sm font-semibold mt-1">{lang === "zh" ? "《现实主权》数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
             </a>
-            <a href="https://sovereign-ai.psyverse.fun/?src=civlab-ai-replacement-map" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "源码合辑 · $59 对比 $1,663" : "PRODUCTION BUNDLE · $59 VS $1,663"}</div>
-              <div className="text-sm font-semibold mt-1">{lang === "zh" ? "79 款 AI 接口与 77 件套源码 →" : "79 Live x402 APIs & 77 Kits →"}</div>
+            <a href="https://psyverse.fun/pay?sku=sovereign-ai&src=civlab-ai-replacement-map#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "源码合辑 · $59 对比 $1,739" : "PRODUCTION BUNDLE · $59 VS $1,739"}</div>
+              <div className="text-sm font-semibold mt-1">{lang === "zh" ? "83 款 AI 接口与 81 件套源码 →" : "83 Live x402 APIs & 81 Kits →"}</div>
             </a>
-            <a href="https://ai-for-money.psyverse.fun/?src=civlab-ai-replacement-map" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "变现指南 · 33 套实测方案" : "REVENUE PLAYBOOKS · 33 STACKS"}</div>
-              <div className="text-sm font-semibold mt-1">{lang === "zh" ? "AI 搞钱实测方案库 →" : "AI for Money Cashflow Lab →"}</div>
+            <a href="https://sovereign-ai.psyverse.fun/?src=civlab-ai-replacement-map" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "主权总站 · 83 款实测工具" : "SOVEREIGN HUB · 83 LIVE TOOLS"}</div>
+              <div className="text-sm font-semibold mt-1">{lang === "zh" ? "Sovereign AI Hub & 实战配方库 →" : "Sovereign AI Hub & Playbooks →"}</div>
             </a>
           </div>
           <div className="font-mono text-xs opacity-75">
